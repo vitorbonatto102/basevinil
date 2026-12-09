@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import auctionResultData from "./data/auction-results.json";
 import wantedData from "./data/wanted.json";
 import bv65902Radar from "./data/bv-65902-radar.json";
+import catavento67354Radar from "./data/catavento-67354-radar.json";
 
 type MarketObservation = {
   source: string;
@@ -3056,6 +3057,18 @@ const muller65046AuctionWatch: AuctionWatch[] = [
 
 const auctionEvents: AuctionEvent[] = [
   {
+    id: "catavento-discos-67354",
+    house: "Catavento Discos",
+    title: "77º Leilão · discos de vinil e equipamentos vintage",
+    dates: "11 e 12 de dezembro · 20h",
+    expiresAt: "2026-12-14T00:00:00-03:00",
+    costs: "5% de comissão. Frete e embalagem a cotar. Discos sem teste de audição. A hora de encerramento da última sessão não foi informada.",
+    catalogUrl: "https://leiloes.cataventodiscos.com.br/catalogo.asp?Num=67354&Nav=lista&Sec=Catalogo&Pag=1&Srt=0",
+    updatedAt: "9 dez 2026 · 499 lotes em 17 páginas. O catálogo do leiloeiro mostra os lances em tempo real.",
+    syncCatalog: false,
+    items: catavento67354Radar as AuctionWatch[],
+  },
+  {
     id: "bv-colecionismo-65902",
     house: "BV Colecionismo",
     title: "Vinil em dose dupla · rock, MPB, funk, soul, samba e jazz",
@@ -4181,7 +4194,7 @@ export default function Home() {
   const todayAuctionKey = localDateKey(clock);
   const earliestAuctionKey = shiftDateKey(todayAuctionKey, -2);
   const visibleAuctionEvents = auctionEvents.filter((event) =>
-    event.items.some((item) => {
+    clock < Date.parse(event.expiresAt) && event.items.some((item) => {
       const date = auctionDateKey(item.date);
       return date !== null && date >= earliestAuctionKey;
     }));
