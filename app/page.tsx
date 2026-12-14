@@ -6,6 +6,7 @@ import auctionResultData from "./data/auction-results.json";
 import wantedData from "./data/wanted.json";
 import bv65902Radar from "./data/bv-65902-radar.json";
 import catavento67354Radar from "./data/catavento-67354-radar.json";
+import bruce66930Radar from "./data/bruce-66930-radar.json";
 
 type MarketObservation = {
   source: string;
@@ -3056,6 +3057,18 @@ const muller65046AuctionWatch: AuctionWatch[] = [
 ];
 
 const auctionEvents: AuctionEvent[] = [
+  {
+    id: "bruce-angeiras-66930",
+    house: "Bruce Angeiras · Leilão Méier",
+    title: "55º Leilão Méier · 13º exclusivo de discos de vinil",
+    dates: "14, 15 e 16 de dezembro · 15h",
+    expiresAt: "2026-12-18T00:00:00-03:00",
+    costs: "5% de comissão. Frete e embalagem a cotar. Retirada no Méier, Rio de Janeiro. Horário do fim da última sessão ainda sem confirmação.",
+    catalogUrl: "https://www.bruceangeirasleiloeiro.com.br/catalogo.asp?Num=66930",
+    updatedAt: "14 dez 2026 · 933 lotes em 26 páginas. Confira os lances atuais no leiloeiro.",
+    syncCatalog: false,
+    items: bruce66930Radar as AuctionWatch[],
+  },
   {
     id: "catavento-discos-67354",
     house: "Catavento Discos",

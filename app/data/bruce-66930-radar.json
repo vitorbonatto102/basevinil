@@ -1,0 +1,746 @@
+[
+  {
+    "lot": 41,
+    "artist": "João Bosco",
+    "title": "Caça à Raposa",
+    "date": "14 dez · 15h",
+    "condition": "LP de 1975 segundo a ficha. Disco e capa descritos em bom estado.",
+    "currentBid": 20,
+    "nextBid": 30,
+    "ceiling": 45,
+    "priority": "Prioridade · MPB",
+    "tone": "high",
+    "note": "Próximo a R$ 31,50 com comissão. Eu tentaria até R$ 40, com R$ 45 como limite.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33314110",
+    "analysis": {
+      "score": 7.5,
+      "confidence": "média",
+      "greatBuy": 30,
+      "fairBid": 40,
+      "market": "LP usado indexado a R$ 70, outros a R$ 120–130. Discou Discou indica estoque da edição de 1975 VG+/VG+ a R$ 95 no Pix.",
+      "risks": "Conferir selo, encarte e ruído. O grau VG+ do comparável é mais específico que o do leilão.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://lista.mercadolivre.com.br/lp-joao-bosco-caca-a-raposa",
+          "status": "Pedido indexado, estoque a confirmar",
+          "edition": "Usados do mesmo álbum, ano e conservação variam",
+          "price": "R$ 70 / 120 / 130",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        },
+        {
+          "source": "Discou Discou",
+          "url": "https://discoudiscou.com.br/produtos/joao-bosco-caca-a-raposa-1975-copia-1gs7d/",
+          "status": "Página oferece compra",
+          "edition": "1975, capa e disco VG+",
+          "price": "R$ 95 Pix / 100",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 129,
+    "artist": "Milton Nascimento",
+    "title": "Geraes",
+    "date": "14 dez · 15h",
+    "condition": "LP de 1976 declarado, em bom estado segundo a ficha.",
+    "currentBid": 40,
+    "nextBid": 50,
+    "ceiling": 60,
+    "priority": "Márcio · teto curto",
+    "tone": "medium",
+    "note": "Próximo a R$ 52,50. Vale acompanhar se a capa e os encartes estiverem inteiros.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33337964",
+    "analysis": {
+      "score": 6,
+      "confidence": "baixa",
+      "greatBuy": 40,
+      "fairBid": 50,
+      "market": "Histórico interno de R$ 19 em leilão, R$ 70 em oferta combinada e R$ 87 na Adornos. A Molotov apresenta cópia VG+/VG de 1976 por R$ 95.",
+      "risks": "Confirmar edição e encartes. O histórico não informa condição equivalente.",
+      "comparables": [
+        {
+          "source": "Molotov Discos",
+          "url": "https://www.molotovdiscos.com.br/produtos/lp-milton-nascimento-geraes-1976-63da2/",
+          "status": "Página oferece compra",
+          "edition": "1976, disco VG+ e capa VG",
+          "price": "R$ 95",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 146,
+    "artist": "Milton Nascimento, Pedro Casaldáliga & Pedro Tierra",
+    "title": "Missa dos Quilombos",
+    "date": "14 dez · 15h",
+    "condition": "LP de 1982 declarado em bom estado. Livreto a confirmar.",
+    "currentBid": 20,
+    "nextBid": 20,
+    "bidLabel": "Inicial",
+    "ceiling": 30,
+    "priority": "Melhor exemplar entre os dois",
+    "tone": "high",
+    "note": "Sem lance, R$ 21 com comissão. O lote 87 tem riscos e oxidação e já exige R$ 30 antes da taxa.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33341389",
+    "analysis": {
+      "score": 7,
+      "confidence": "média",
+      "greatBuy": 20,
+      "fairBid": 25,
+      "market": "Mercado Livre indexou pedido de R$ 50. Estilhaços e Dromedário mostram R$ 40 e R$ 50 esgotados. O catálogo próprio tem Adornos a R$ 87.",
+      "risks": "Confirmar livreto e selo Ariola. A disponibilidade do menor anúncio não foi verificada individualmente.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://lista.mercadolivre.com.br/lp-milton-nascimento-missa-dos-quilombos",
+          "status": "Pedido indexado, estoque a confirmar",
+          "edition": "LP usado, estado e livreto a conferir no anúncio",
+          "price": "R$ 50",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        },
+        {
+          "source": "Estilhaços Discos",
+          "url": "https://estilhacosdiscos.com.br/produto/milton-nascimento-missa-dos-quilombos-1982/",
+          "status": "Esgotado",
+          "edition": "Prensagem de 1982 com livreto",
+          "price": "R$ 40",
+          "shipping": "Indisponível",
+          "checkedAt": "14/12/2026"
+        },
+        {
+          "source": "Dromedário Discos",
+          "url": "https://dromedariodiscos.com/produtos/lp-milton-nascimento-missa-dos-quilombos/",
+          "status": "Esgotado",
+          "edition": "LP de 1982",
+          "price": "R$ 50",
+          "shipping": "Indisponível",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 274,
+    "artist": "João Gilberto",
+    "title": "João",
+    "date": "14 dez · 15h",
+    "condition": "LP de 1991 declarado. Riscos no lado A.",
+    "currentBid": 10,
+    "nextBid": 20,
+    "ceiling": 40,
+    "priority": "Só com risco aceitável",
+    "tone": "careful",
+    "note": "Próximo a R$ 21. Com riscos num disco de voz e violão, eu tentaria na entrada e manteria teto baixo.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33392825",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "baixa",
+      "greatBuy": 20,
+      "fairBid": 30,
+      "market": "A coleta Virola para Philips 848 188-1 parte de R$ 80–99. A Loja Monstro exibe usado a R$ 150. Esses pedidos não determinam o valor de um exemplar riscado.",
+      "risks": "Profundidade dos riscos e reprodução do lado A desconhecidas.",
+      "comparables": [
+        {
+          "source": "Virola",
+          "url": "https://virola.com.br/master/4420",
+          "status": "Anúncios coletados, sem confirmação individual de estoque",
+          "edition": "Philips 848 188-1 de 1991, condições variadas",
+          "price": "R$ 80 / 88,90 / 99 na ponta baixa",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        },
+        {
+          "source": "Loja Monstro",
+          "url": "https://lojamonstro.com.br/produtos/lp-joao-gilberto-joao-1991-vinil-usado/",
+          "status": "Pedido indexado, estoque a confirmar",
+          "edition": "1991 usado em bom estado declarado",
+          "price": "R$ 150",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 389,
+    "artist": "Egberto Gismonti",
+    "title": "Trem Caipira",
+    "date": "15 dez · 15h",
+    "condition": "LP de 1985. Disco e capa descritos em bom estado.",
+    "currentBid": 20,
+    "nextBid": 30,
+    "ceiling": 45,
+    "priority": "Prioridade · instrumental",
+    "tone": "high",
+    "note": "Próximo a R$ 31,50. O histórico barato do catálogo segura o teto.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33394093",
+    "analysis": {
+      "score": 7,
+      "confidence": "média",
+      "greatBuy": 30,
+      "fairBid": 40,
+      "market": "Histórico interno de R$ 59–69. Mercado Livre indexa LPs desde R$ 79–85 e loja oferece cópia usada acima de R$ 100.",
+      "risks": "Conferir encarte e mídia. Nenhuma audição independente.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://lista.mercadolivre.com.br/lp-egberto-gismonti-trem-caipira",
+          "status": "Pedido indexado, estoque a confirmar",
+          "edition": "LPs usados, estado variável",
+          "price": "R$ 79 / 85 / 129",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        },
+        {
+          "source": "Taioba Discos",
+          "url": "https://taiobadiscos.com.br/collections/disco-de-vinil/products/egberto-gismonti-trem-caipira-disco-de-vinil-lp-usado",
+          "status": "Página oferece compra",
+          "edition": "LP usado, grau a conferir por exemplar",
+          "price": "R$ 114,90 Pix / 140",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 392,
+    "artist": "Charlie Haden, Jan Garbarek & Egberto Gismonti",
+    "title": "Magico",
+    "date": "15 dez · 15h",
+    "condition": "LP de 1983 declarado. Disco e capa em bom estado segundo a ficha. Selo a conferir.",
+    "currentBid": 20,
+    "nextBid": 30,
+    "ceiling": 50,
+    "priority": "Jazz · vale na entrada",
+    "tone": "medium",
+    "note": "Próximo a R$ 31,50. Bom para completar o bloco de Egberto, com teto conservador.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33394131",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "baixa",
+      "greatBuy": 30,
+      "fairBid": 40,
+      "market": "O Sebo do Vinil exibe ECM datado de 1980 a R$ 214,90. Falta comparável local confirmado da edição de 1983.",
+      "risks": "Reconferir a prensagem e evitar usar o preço da outra edição como referência direta.",
+      "comparables": [
+        {
+          "source": "Sebo do Vinil",
+          "url": "https://sebodovinil.com.br/disco/magico-lp-capa-vg-disco-vg/",
+          "status": "Página oferece compra",
+          "edition": "ECM listado como 1980, ano diferente do lote",
+          "price": "R$ 214,90",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 393,
+    "artist": "Egberto Gismonti",
+    "title": "Alma",
+    "date": "15 dez · 15h",
+    "condition": "LP de 1986. Disco e capa descritos em bom estado.",
+    "currentBid": 10,
+    "nextBid": 20,
+    "ceiling": 40,
+    "priority": "Prioridade · melhor entrada do bloco",
+    "tone": "high",
+    "note": "Próximo a R$ 21. Compraria perto da entrada, com R$ 40 de teto.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33394144",
+    "analysis": {
+      "score": 7.5,
+      "confidence": "média",
+      "greatBuy": 20,
+      "fairBid": 30,
+      "market": "Mercado Livre indexou EMI 1986 com dois encartes a R$ 60. Outros pedidos a R$ 80–100. Referências internas de R$ 59–69.",
+      "risks": "Confirmar os encartes. A referência de R$ 60 inclui os dois, então a falta deles no lote pesa.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://lista.mercadolivre.com.br/lp-egberto-gismonti-alma-1986",
+          "status": "Pedido indexado, estoque a confirmar",
+          "edition": "LP 1986 com dois encartes a R$ 60 e outros usados",
+          "price": "R$ 60 / 80 / 100",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        },
+        {
+          "source": "Sebo do Vinil",
+          "url": "https://sebodovinil.com.br/disco/egberto-gismonti-alma-lp-capa-vg-disco-vg/",
+          "status": "Pedido indexado, estoque a confirmar",
+          "edition": "1986, exemplar graduado",
+          "price": "R$ 194,90",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 396,
+    "artist": "Egberto Gismonti",
+    "title": "Dança dos Escravos",
+    "date": "15 dez · 15h",
+    "condition": "LP de 1989 declarado. Disco em bom estado e capa com leves desgastes.",
+    "currentBid": 20,
+    "nextBid": 30,
+    "ceiling": 50,
+    "priority": "Bom adicional instrumental",
+    "tone": "medium",
+    "note": "Próximo a R$ 31,50. Eu tentaria antes de investir mais no mesmo artista.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33394213",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "baixa",
+      "greatBuy": 30,
+      "fairBid": 40,
+      "market": "Shopee mostra exemplar anunciado com encarte por R$ 104,50 no Pix. Poucos comparáveis locais de condição equivalente.",
+      "risks": "Encarte a conferir. A cópia da Shopee tem disponibilidade a reconfirmar.",
+      "comparables": [
+        {
+          "source": "Shopee",
+          "url": "https://shopee.com.br/Lp-Egberto-Gismonti-Dan%C3%A7a-Dos-Escravos-1989-Encarte-Vinil-i.430080907.13718680675",
+          "status": "Pedido indexado, estoque a confirmar",
+          "edition": "LP de 1989 anunciado com encarte",
+          "price": "R$ 104,50 Pix / 110",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 481,
+    "artist": "Luiz Melodia",
+    "title": "Pérola Negra",
+    "date": "15 dez · 15h",
+    "condition": "LP de 1982 declarado, bom estado de disco e capa. Reedição Fontana/Philips a conferir.",
+    "currentBid": 70,
+    "nextBid": 80,
+    "ceiling": 90,
+    "priority": "Márcio · reedição de 1982",
+    "tone": "medium",
+    "note": "Próximo a R$ 84. Faz sentido se o Márcio aceitar a reedição. Teto curto até conferir a mídia.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33416047",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "baixa",
+      "greatBuy": 70,
+      "fairBid": 80,
+      "market": "Mercado Livre indexa Fontana 1982 a R$ 200 e outro exemplar descrito como excelente a R$ 350. A consulta anterior encontrou OLX indexada a R$ 139, cuja oferta não foi revalidada.",
+      "risks": "Confirmar 6488 151 no selo. A primeira edição de 1973 e os Noize têm preços próprios.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://lista.mercadolivre.com.br/lp-luiz-melodia-perola-negra",
+          "status": "Pedido indexado, estoque a confirmar",
+          "edition": "Fontana 1982 e outro LP 1982 excelente",
+          "price": "R$ 200 / 350",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        },
+        {
+          "source": "OLX",
+          "url": "https://www.olx.com.br/anuncios/luiz-melodia",
+          "status": "Referência indexada em outubro, estoque atual não confirmado",
+          "edition": "Reedição 1982, estado a conferir",
+          "price": "R$ 139",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 516,
+    "artist": "Chico Buarque",
+    "title": "Construção",
+    "date": "15 dez · 15h",
+    "condition": "LP de 1971 declarado em bom estado. Prensagem e capa a confirmar.",
+    "currentBid": 70,
+    "nextBid": 80,
+    "ceiling": 100,
+    "priority": "Márcio · confirme selo e capa",
+    "tone": "medium",
+    "note": "Próximo a R$ 84. Olharia a prensagem e a capa antes de passar de R$ 80.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33397594",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "baixa",
+      "greatBuy": 70,
+      "fairBid": 80,
+      "market": "O índice Virola mostra pedidos usados em várias edições e condições, inclusive capa reproduzida. A mediana geral não serve para precificar esta cópia específica.",
+      "risks": "Confirmar capa original, selo, matriz e ruído. Teto provisório para exemplar íntegro.",
+      "comparables": [
+        {
+          "source": "Virola",
+          "url": "https://virola.com.br/master/846",
+          "status": "Anúncios coletados, sem confirmação individual de estoque",
+          "edition": "Edições e condições misturadas, somente contexto de mercado",
+          "price": "R$ 200–400 no intervalo central",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 531,
+    "artist": "Milton Nascimento & Wayne Shorter",
+    "title": "A Barca dos Amantes",
+    "date": "15 dez · 15h",
+    "condition": "LP de 1986 declarado em bom estado. Leves desgastes nas extremidades da capa.",
+    "currentBid": 10,
+    "nextBid": 20,
+    "ceiling": 30,
+    "priority": "Entrada baixa · bom para pacote",
+    "tone": "high",
+    "note": "Próximo a R$ 21. O pedido baixo de R$ 40 e o histórico a R$ 43 contêm o teto.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33404802",
+    "analysis": {
+      "score": 7,
+      "confidence": "média",
+      "greatBuy": 20,
+      "fairBid": 30,
+      "market": "Mercado Livre indexa LPs a R$ 40 e R$ 60 com encarte. Discos do Elias indica estoque de exemplar de 1986 por R$ 76,80 no Pix. Adornos já teve R$ 43.",
+      "risks": "Confirmar encarte. Frete isolado pode consumir a diferença até o anúncio barato.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://lista.mercadolivre.com.br/lp-milton-nascimento-a-barca-dos-amantes",
+          "status": "Pedido indexado, estoque a confirmar",
+          "edition": "LP usado a R$ 40 e Barclay com encarte a R$ 60",
+          "price": "R$ 40 / 60 / 80",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        },
+        {
+          "source": "Discos do Elias",
+          "url": "https://discosdoelias.com.br/discos-de-vinil/a-barca-dos-amantes-1986-milton-nascimento/",
+          "status": "Página oferece compra",
+          "edition": "LP 1986 usado",
+          "price": "R$ 76,80 Pix / 80",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 559,
+    "artist": "Sônia Santos",
+    "title": "Sônia Santos",
+    "date": "15 dez · 15h",
+    "condition": "LP de 1975 declarado em ótimo estado. Logotipo Som Livre na foto da capa.",
+    "currentBid": 50,
+    "nextBid": 60,
+    "ceiling": 90,
+    "priority": "Samba e soul · confira a edição",
+    "tone": "medium",
+    "note": "Próximo a R$ 63. É um dos que eu abriria pelas fotos, com teto provisório de R$ 90.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33406864",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "baixa",
+      "greatBuy": 60,
+      "fairBid": 70,
+      "market": "Mania de Vinil tem LP homônimo VG+/VG+ a R$ 221 no Pix, mas a página não identifica com clareza ano e selo. A oferta de 1975 do Vinil SP requer confirmação de preço e estoque.",
+      "risks": "Apenas comparáveis incompletos. Confirmar selo, número e qualidade da mídia.",
+      "comparables": [
+        {
+          "source": "Mania de Vinil",
+          "url": "https://maniadevinil.com.br/produtos/lp-sonia-santos/",
+          "status": "Página oferece compra",
+          "edition": "LP homônimo VG+/VG+, ano e selo a confirmar",
+          "price": "R$ 221 Pix / 260",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        },
+        {
+          "source": "Vinil SP",
+          "url": "https://www.vinilsp.com.br/lp-sonia-santos-sonia-santos-1975--",
+          "status": "Pedido indexado, estoque a confirmar",
+          "edition": "LP anunciado como 1975",
+          "price": "Preço atual não confirmado",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 660,
+    "artist": "João Gilberto",
+    "title": "Chega de Saudade",
+    "date": "16 dez · 15h",
+    "condition": "Álbum de 1959. As fotos mostram marca EMI/Odeon no selo e na contracapa, indicando reedição. Ano exato a confirmar.",
+    "currentBid": 120,
+    "nextBid": 140,
+    "ceiling": 120,
+    "priority": "Márcio · próximo acima do teto",
+    "tone": "careful",
+    "note": "Próximo a R$ 147. Eu passaria por esse mínimo. As fotos apontam para reedição.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33452167",
+    "analysis": {
+      "score": 5,
+      "confidence": "baixa",
+      "greatBuy": 80,
+      "fairBid": 110,
+      "market": "A versão nova indexada perto de R$ 161 é de outra edição. Pedidos da primeira prensagem ficam fora da comparação. Falta referência exata para este selo.",
+      "risks": "Confirmar código no rótulo e matriz. Não pagar prêmio de edição de 1959.",
+      "comparables": []
+    }
+  },
+  {
+    "lot": 670,
+    "artist": "Milton Nascimento",
+    "title": "Courage",
+    "date": "16 dez · 15h",
+    "condition": "LP anunciado como 1969. Capa A&M com avaria visível e desgaste. Disco descrito em bom estado.",
+    "currentBid": 20,
+    "nextBid": 30,
+    "ceiling": 50,
+    "priority": "Boa entrada · capa avariada",
+    "tone": "medium",
+    "note": "Próximo a R$ 31,50. Sai barato pelo título se a mídia estiver boa, com desconto forte pela capa.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33464951",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "baixa",
+      "greatBuy": 30,
+      "fairBid": 40,
+      "market": "Tracks Rio oferece A&M 2.037 estéreo EX/EX a R$ 220. Monstro indexa o mono a R$ 250. Ambos servem de referência de edição, com condição superior ou diferente.",
+      "risks": "Capa danificada. Confirmar mono ou estéreo pelo selo e matriz e checar audição antes de subir.",
+      "comparables": [
+        {
+          "source": "Tracks Rio",
+          "url": "https://tracksrio.com.br/shop/milton-nascimento-courage-lp-usado-6380",
+          "status": "Página oferece compra",
+          "edition": "A&M 2.037 BR de 1969, estéreo EX/EX",
+          "price": "R$ 220",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        },
+        {
+          "source": "Loja Monstro",
+          "url": "https://lojamonstro.com.br/produtos/lp-milton-nascimento-courage-1969-mono-vinil-usado-1ohu3/",
+          "status": "Pedido indexado, estoque a confirmar",
+          "edition": "Brasil de 1969, mono, condição diferente",
+          "price": "R$ 250",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 749,
+    "artist": "João Gilberto, Caetano Veloso, Gilberto Gil & Maria Bethânia",
+    "title": "Brasil",
+    "date": "16 dez · 15h",
+    "condition": "LP de 1981 declarado em bom estado. Variante WEA a conferir.",
+    "currentBid": 10,
+    "nextBid": 20,
+    "ceiling": 40,
+    "priority": "Prioridade · melhor cópia pelo lance",
+    "tone": "high",
+    "note": "Próximo a R$ 21. O lote 742 do mesmo álbum exige R$ 40 antes da taxa. Começaria pelo 749.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33477042",
+    "analysis": {
+      "score": 7.5,
+      "confidence": "média",
+      "greatBuy": 20,
+      "fairBid": 30,
+      "market": "Virola coleta pedidos da WEA BR 38.045 desde R$ 79,90. Marcondes e Sebo Cultural mostram R$ 90 e R$ 80 esgotados. Enjoei indexa oferta a R$ 120.",
+      "risks": "Conferir variante e estado das duas cópias, sobretudo se o lote mais barato subir.",
+      "comparables": [
+        {
+          "source": "Virola",
+          "url": "https://virola.com.br/master/1434",
+          "status": "Anúncios coletados, sem confirmação individual de estoque",
+          "edition": "WEA BR 38.045 de 1981, estado variável",
+          "price": "A partir de R$ 79,90",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        },
+        {
+          "source": "Enjoei",
+          "url": "https://www.enjoei.com.br/joao-gilberto-caetano-veloso-gilberto-gil-e-maria-bethania-brasil/s?q=joao+gilberto+caetano+veloso+gilberto+gil+e+maria+bethania+brasil",
+          "status": "Pedido indexado, estoque a confirmar",
+          "edition": "LP Brasil, prensagem e estado a conferir",
+          "price": "R$ 120",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        },
+        {
+          "source": "O Sebo Cultural",
+          "url": "https://lojasebocultural.com.br/produto/joao-gilberto-caetano-veloso-gilberto-gil-maria-bethania-brasil-2/",
+          "status": "Esgotado",
+          "edition": "LP de 1981, mídia descrita em excelente estado",
+          "price": "R$ 80",
+          "shipping": "Indisponível",
+          "checkedAt": "14/12/2026"
+        },
+        {
+          "source": "Marcondes Discos",
+          "url": "https://www.marcondesdiscos.com.br/p/lp-joao-gilberto-caetano-veloso-gilberto-gil-maria-bethania-brasil/",
+          "status": "Esgotado",
+          "edition": "LP datado de 1981",
+          "price": "R$ 90",
+          "shipping": "Indisponível",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 754,
+    "artist": "João Bosco",
+    "title": "Tiro de Misericórdia",
+    "date": "16 dez · 15h",
+    "condition": "LP de 1977 declarado em bom estado. Encarte a confirmar.",
+    "currentBid": 10,
+    "nextBid": 20,
+    "ceiling": 40,
+    "priority": "Prioridade · samba e MPB",
+    "tone": "high",
+    "note": "Próximo a R$ 21. É um dos melhores lances da quarta mesmo olhando o piso do Mercado Livre.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33477834",
+    "analysis": {
+      "score": 8,
+      "confidence": "média",
+      "greatBuy": 20,
+      "fairBid": 30,
+      "market": "Mercado Livre indexa edição RCA 1977 com encarte a R$ 65 e outros pedidos de R$ 70–85. Discos do Elias apresenta mídia VG+ por R$ 85,50 no Pix.",
+      "risks": "Checar encarte e se a mídia toca sem ruído forte antes de levar ao teto.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://lista.mercadolivre.com.br/lp-joao-bosco-tiro-de-misericordia",
+          "status": "Pedido indexado, estoque a confirmar",
+          "edition": "RCA 1977 com encarte a R$ 65 e LPs usados",
+          "price": "R$ 65 / 70 / 75 / 85",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        },
+        {
+          "source": "Discos do Elias",
+          "url": "https://www.discosdoelias.com.br/produtos/tiro-de-misericordia-joao-bosco-1977-vinil-lp/",
+          "status": "Página oferece compra",
+          "edition": "LP de 1977 e mídia VG+",
+          "price": "R$ 85,50 Pix / 90",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 780,
+    "artist": "Milton Nascimento",
+    "title": "Clube da Esquina 2 (2LP)",
+    "date": "16 dez · 15h",
+    "condition": "LP duplo de 1978 declarado. Discos em bom estado, capa com leves marcas.",
+    "currentBid": 80,
+    "nextBid": 90,
+    "ceiling": 110,
+    "priority": "Duplo com margem curta",
+    "tone": "medium",
+    "note": "Próximo a R$ 94,50. Faz sentido se vier com os dois discos, capa e encartes completos.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33516282",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "média",
+      "greatBuy": 80,
+      "fairBid": 90,
+      "market": "Adornos tem referências históricas de R$ 148/189. O duplo de 1978 aparece a R$ 250 na Estilhaços, com disponibilidade a reconfirmar.",
+      "risks": "Conferir as quatro faces, a prensagem e a completude. O álbum de 1972 é uma procura diferente.",
+      "comparables": [
+        {
+          "source": "Estilhaços Discos",
+          "url": "https://estilhacosdiscos.com.br/produto/clube-da-esquina-2-duplo1978/",
+          "status": "Pedido indexado, estoque a confirmar",
+          "edition": "Duplo de 1978, grau a conferir",
+          "price": "R$ 250",
+          "shipping": "Frete a cotar, total entregue desconhecido",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 809,
+    "artist": "Elis Regina & Tom Jobim",
+    "title": "Elis & Tom",
+    "date": "16 dez · 15h",
+    "condition": "Álbum de 1974. Riscos no lado B e capa oxidada. Contracapa com marca de série Philips.",
+    "currentBid": 30,
+    "nextBid": 40,
+    "ceiling": 50,
+    "priority": "Márcio · riscos no lado B",
+    "tone": "careful",
+    "note": "Próximo a R$ 42. Só tentaria se o Márcio aceitar a conservação e o lado B tocar bem.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33477809",
+    "analysis": {
+      "score": 6,
+      "confidence": "baixa",
+      "greatBuy": 30,
+      "fairBid": 40,
+      "market": "Arcanjo mostra cópia Philips de capa simples esgotada a R$ 159,20 no Pix. Adornos já registrou R$ 189 sem edição confirmada. Pedidos de capa dupla e melhor estado ficam fora do teto.",
+      "risks": "Não confirmar primeira prensagem pela data do álbum. Riscos no lado B são a principal incerteza.",
+      "comparables": [
+        {
+          "source": "Arcanjo Discos",
+          "url": "https://www.arcanjodiscos.com.br/produtos/vinil-lp-elis-tom-elis-tom-selo-philips-edicao-original-brasileira-capa-simples-de-1974-xzqiw/",
+          "status": "Esgotado",
+          "edition": "Philips de capa simples, anunciado como 1974",
+          "price": "R$ 159,20 Pix / 199",
+          "shipping": "Indisponível",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 928,
+    "artist": "Hermeto Pascoal",
+    "title": "Hermeto Solo — Por Diferentes Caminhos (2LP)",
+    "date": "16 dez · 15h",
+    "condition": "LP duplo, ano do exemplar não informado. Discos em bom estado e capa com leves desgastes.",
+    "currentBid": 40,
+    "nextBid": 50,
+    "ceiling": 60,
+    "priority": "Duplo · não esticar",
+    "tone": "medium",
+    "note": "Próximo a R$ 52,50. Eu tentaria perto do mínimo, depois de conferir os dois discos.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33536262",
+    "analysis": {
+      "score": 6,
+      "confidence": "baixa",
+      "greatBuy": 40,
+      "fairBid": 50,
+      "market": "Boa Viagem tem duplo VG+/VG+ esgotado a R$ 90. Falta uma oferta nacional equivalente disponível confirmada.",
+      "risks": "Confirmar a edição e o estado dos quatro lados.",
+      "comparables": [
+        {
+          "source": "Boa Viagem Discos",
+          "url": "https://boaviagemdiscos.com.br/produto/hermeto-pascoal-hermeto-solo-por-diferentes-caminhos/",
+          "status": "Esgotado",
+          "edition": "Duplo VG+/VG+",
+          "price": "R$ 90",
+          "shipping": "Indisponível",
+          "checkedAt": "14/12/2026"
+        }
+      ]
+    }
+  }
+]
