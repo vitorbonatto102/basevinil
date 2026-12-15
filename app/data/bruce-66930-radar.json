@@ -478,6 +478,75 @@
     }
   },
   {
+    "lot": 602,
+    "artist": "Jorge Ben",
+    "title": "Sonsual",
+    "date": "15 dez · 15h",
+    "condition": "LP de 1984. Disco com riscos e capa com leves manchas de oxidação. Encarte e teste de áudio não informados.",
+    "currentBid": 50,
+    "nextBid": 60,
+    "ceiling": 70,
+    "priority": "Interesse pessoal · checar riscos",
+    "tone": "careful",
+    "note": "Próximo a R$ 63 com comissão. R$ 60 é meu limite sem teste; R$ 70 só se os riscos forem superficiais, sem pulos, e o frete ficar leve.",
+    "url": "https://www.bruceangeirasleiloeiro.com.br/peca.asp?ID=33411201",
+    "analysis": {
+      "score": 6,
+      "confidence": "baixa",
+      "greatBuy": 50,
+      "fairBid": 60,
+      "market": "Goyaba exibe R$ 80 esgotado. Estilhaços exibe R$ 120 esgotado num promo VG+/VG+ com encarte. O piso de R$ 220 do Virola é pedido coletado em novembro, não arremate. Nenhuma venda concluída comparável confirmada.",
+      "risks": "Som Livre 403.6305 é a referência de 1984; confira o selo e o encarte do lote. Os riscos podem afetar a audição. Frete do Bruce é separado do Firmino.",
+      "comparables": [
+        {
+          "source": "OLX",
+          "url": "https://sp.olx.com.br/regiao-de-sao-jose-do-rio-preto/cds-dvds/jorge-ben-jor-sonsual-disco-de-vinil-lp-1507340027",
+          "status": "Página removida ou indisponível",
+          "edition": "LP usado, estado não confirmado",
+          "price": "R$ 189 indexado",
+          "shipping": "Indisponível",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Mercado Livre",
+          "url": "https://produto.mercadolivre.com.br/MLB-5407981323",
+          "status": "Link redireciona; oferta indisponível",
+          "edition": "LP usado, grau não verificado",
+          "price": "R$ 249,90 indexado",
+          "shipping": "Indisponível",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Goyaba Discos",
+          "url": "https://goyabadiscos.com/produtos/jorge-ben-sonsual/",
+          "status": "Esgotado; venda não confirmada",
+          "edition": "Som Livre 1984 com encarte; grau não informado",
+          "price": "R$ 80",
+          "shipping": "Indisponível",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Estilhaços Discos",
+          "url": "https://estilhacosdiscos.com.br/produto/jorge-ben-ben-jorge-sonsual-1984/",
+          "status": "Esgotado; venda não confirmada",
+          "edition": "Promo Som Livre 1984 VG+/VG+, com encarte",
+          "price": "R$ 120",
+          "shipping": "Indisponível",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Virola / Discogs",
+          "url": "https://virola.com.br/master/4923",
+          "status": "Pedidos de novembro; disponibilidade não confirmada",
+          "edition": "Som Livre 403.6305, graus não verificados",
+          "price": "R$ 220 / 300 / 541,50",
+          "shipping": "Frete a cotar; total entregue não verificado",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
     "lot": 660,
     "artist": "João Gilberto",
     "title": "Chega de Saudade",
