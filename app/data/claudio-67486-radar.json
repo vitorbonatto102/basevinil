@@ -1,16 +1,253 @@
 [
   {
+    "lot": 10,
+    "artist": "U2",
+    "title": "October",
+    "date": "15 dez · 15h",
+    "condition": "1987 na ficha. Capa Island e encarte VG+, disco VG++.",
+    "currentBid": 35,
+    "nextBid": 40,
+    "ceiling": 50,
+    "priority": "Cedo · com encarte",
+    "tone": "high",
+    "note": "Entraria cedo. O LP mais barato com capa reimpressa não é equivalente.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33632000",
+    "analysis": {
+      "score": 7,
+      "confidence": "média",
+      "greatBuy": 40,
+      "fairBid": 45,
+      "market": "A base tem R$ 70 e Adornos a R$ 109. Na consulta, R$ 70 era capa reimpressa; com capa de época, os pedidos ficaram perto de R$ 91–120.",
+      "risks": "Só há duas fotos. Confirmar se a capa é de época, se acompanha o encarte e se o disco toca sem ruídos.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-u2-october/up/MLBU3841824893",
+          "status": "Ativo",
+          "edition": "LP em bom estado, capa amarelada",
+          "price": "R$ 91",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-u2-october-capa-reimpressa/up/MLBU3272895070",
+          "status": "Na listagem, inferior",
+          "edition": "Capa reproduzida",
+          "price": "R$ 70",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Vinil 11",
+          "url": "https://vinil11store.com.br/produtos/october-u2-1987-lp-vinil/",
+          "status": "Pedido indexado",
+          "edition": "1987, ótimo estado; encarte a conferir",
+          "price": "R$ 120",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 17,
+    "artist": "Accept",
+    "title": "Russian Roulette",
+    "date": "15 dez · 15h",
+    "condition": "1986 na ficha. Disco, capa e encarte VG+.",
+    "currentBid": 40,
+    "nextBid": 45,
+    "ceiling": 55,
+    "priority": "Metal · com encarte",
+    "tone": "medium",
+    "note": "Alternativa ao Metal Heart para quem prefere capa mais conservada. Não perseguiria os pedidos de loja.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33633239",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "baixa",
+      "greatBuy": 40,
+      "fairBid": 50,
+      "market": "Mercado Livre indexa cópias a R$ 170–272 com encarte. R$ 149,90 na Metal Music está esgotado. Sem preço de venda confirmado.",
+      "risks": "Verificar selo e país. Só há evidência de pedidos e anúncio indisponível.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://lista.mercadolivre.com.br/lp-accept-russian",
+          "status": "Pedidos indexados",
+          "edition": "LPs nacionais com encarte, graus a confirmar",
+          "price": "R$ 170 / 272",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Metal Music",
+          "url": "https://www.metalmusic.com.br/product-page/vinil-lp-accept-russian-roulette-1986",
+          "status": "Esgotado",
+          "edition": "Epic 144.888, nacional, EX/MB, encarte MB",
+          "price": "R$ 149,90",
+          "shipping": "Frete e total não informados",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 20,
+    "artist": "David Gilmour",
+    "title": "About Face",
+    "date": "15 dez · 15h",
+    "condition": "1984. Selo Discos CBS na foto, mídia VG++, capa e encarte VG+.",
+    "currentBid": 40,
+    "nextBid": 45,
+    "ceiling": 50,
+    "priority": "Só até R$ 50",
+    "tone": "medium",
+    "note": "Tentaria pelo estado, sem entrar em disputa.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33633262",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "média",
+      "greatBuy": 40,
+      "fairBid": 45,
+      "market": "Um comprador relatou pagar R$ 40 por uma nacional completa bem conservada. Os pedidos de R$ 109 e R$ 180 são varejo e particular, não arremates.",
+      "risks": "O comprador não publicou recibo. A foto do lote confirma CBS, mas não a matriz nem a audição.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-david-gilmour-about-face-1984-vinil-nacional-pink-floyd/up/MLBU5096449324",
+          "status": "Ativo",
+          "edition": "Nacional CBS, 1984, capa VG",
+          "price": "R$ 109",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "OLX",
+          "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/cds-dvds/lps-rock-prog-promocao-de-agosto-1489864550",
+          "status": "Pedido indexado",
+          "edition": "Com encarte, VG/VG+",
+          "price": "R$ 180",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Disconecta",
+          "url": "https://promos.disconecta.com.br/mitos-dos-leiloes-de-discos-de-vinil-e-cds/",
+          "status": "Compra relatada, sem comprovante",
+          "edition": "Brasileiro com encarte íntegro e mídia ótima",
+          "price": "R$ 40",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 23,
+    "artist": "Pavlov’s Dog",
+    "title": "At the Sound of the Bell",
+    "date": "15 dez · 15h",
+    "condition": "Importado, 1976 na ficha. CBS na foto. Disco e encarte VG+, capa VG com desgaste visível.",
+    "currentBid": 25,
+    "nextBid": 30,
+    "ceiling": 40,
+    "priority": "Prog · capa gasta",
+    "tone": "medium",
+    "note": "Bom para ouvir. A contracapa tem bastante desgaste em arco, então eu travaria em R$ 40.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33633287",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "baixa",
+      "greatBuy": 30,
+      "fairBid": 35,
+      "market": "Hip Hop Vinil listou o álbum desde R$ 110. A oferta americana de R$ 189,90 é outra variante e não define o valor da cópia CBS.",
+      "risks": "País e prensagem não identificados. O desgaste da capa reduz o apelo para revenda.",
+      "comparables": [
+        {
+          "source": "Hip Hop Vinil",
+          "url": "https://hiphopvinil.com.br/index.php?limit=50&order=ASC&page=4&path=18&route=product%2Fcategory&sort=pd.name",
+          "status": "Lista indexada",
+          "edition": "LPs do álbum; país e grau sem confirmação",
+          "price": "R$ 110 / 135",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Mercado Livre",
+          "url": "https://lista.mercadolivre.com.br/musica-filmes-seriados/musica-em-leopoldina-minas-gerais/_Frete_MercadoEnvios",
+          "status": "Indexado; não equivalente",
+          "edition": "EUA 1976, estado não informado",
+          "price": "R$ 189,90",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 27,
+    "artist": "Cazuza",
+    "title": "Por Aí",
+    "date": "15 dez · 15h",
+    "condition": "1991 na ficha. Capa, disco e encarte VG+.",
+    "currentBid": 35,
+    "nextBid": 40,
+    "ceiling": 45,
+    "priority": "Depois do Ideologia",
+    "tone": "medium",
+    "note": "Escolheria os lotes 74 e 167 primeiro. Aqui só somaria se ficar perto de R$ 40.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33633364",
+    "analysis": {
+      "score": 6,
+      "confidence": "média",
+      "greatBuy": 35,
+      "fairBid": 40,
+      "market": "Mercado Livre indexa a partir de R$ 75, ou R$ 98 com encarte declarado. A Monstro pediu R$ 100 com capa inferior.",
+      "risks": "Sem arremate equivalente confirmado. Conferir se é a Philips de época com encarte original.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://lista.mercadolivre.com.br/lp-cazuza-por-a%C3%AD",
+          "status": "Pedido indexado",
+          "edition": "LP usado, grau e edição a confirmar",
+          "price": "R$ 75",
+          "shipping": "Grátis na listagem, depende do CEP",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Mercado Livre",
+          "url": "https://lista.mercadolivre.com.br/lp-cazuza-por-ai",
+          "status": "Pedido indexado",
+          "edition": "1991 Philips com encarte",
+          "price": "R$ 98",
+          "shipping": "Grátis na listagem, depende do CEP",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Monstro",
+          "url": "https://lojamonstro.com.br/produtos/lp-cazuza-por-ai/",
+          "status": "Pedido indexado",
+          "edition": "1991, encarte, capa G+, disco VG+",
+          "price": "R$ 100",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
     "lot": 42,
     "artist": "Skid Row",
     "title": "Slave to the Grind",
     "date": "15 dez · 15h",
     "condition": "1991 declarado; capa e disco VG+. Prensagem e encarte a confirmar.",
-    "currentBid": 35,
-    "nextBid": 40,
+    "currentBid": 40,
+    "nextBid": 45,
     "ceiling": 60,
     "priority": "Prioridade · metal",
     "tone": "high",
-    "note": "A R$ 42 com comissão vale abrir as fotos do selo e do encarte.",
+    "note": "Confira selo e encarte. Ainda cabe no teto, mas não pagaria prêmio sem identificar a prensagem.",
     "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33640520",
     "analysis": {
       "score": 7,
@@ -45,6 +282,201 @@
           "edition": "1991, disco VG+ e capa VG",
           "price": "R$ 60 indexado",
           "shipping": "Frete a cotar; total entregue não verificado",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 45,
+    "artist": "Edu Lobo & Chico Buarque",
+    "title": "O Grande Circo Místico",
+    "date": "15 dez · 15h",
+    "condition": "Som Livre, 1983. Disco e encarte VG++, capa VG+ com marca circular na foto.",
+    "currentBid": 25,
+    "nextBid": 30,
+    "ceiling": 35,
+    "priority": "MPB · até R$ 35",
+    "tone": "medium",
+    "note": "No próximo ainda sobra algo frente ao arremate de R$ 40. Eu pararia após mais um incremento.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33640629",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "média",
+      "greatBuy": 25,
+      "fairBid": 30,
+      "market": "Cópia VG+/VG+ arrematada a R$ 40 em julho. Mercado Livre pede R$ 70 com encarte e a Velvet anunciou a R$ 85.",
+      "risks": "Confirmar se o livreto está completo. O estado de conservação é declarado.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-chico-buarque-o-grande-circo-mistico-1983/up/MLBU5288619904",
+          "status": "Ativo",
+          "edition": "1983, com encarte, sinais leves nas bordas",
+          "price": "R$ 70",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Bokomoko",
+          "url": "https://www.bokomoko.com.br/peca/339434-lp-edu-lobo-chico-buarque-o-grande-circo-mistico-1983-capa-disco",
+          "status": "Vendido em julho de 2026",
+          "edition": "Lote 85, 1983, VG+/VG+",
+          "price": "R$ 40",
+          "shipping": "Martelo, sem comissão e envio",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Velvet Discos",
+          "url": "https://www.velvetdiscos.com.br/produtos/lp-edu-lobo-chico-buarque-o-grande-circo-mistico-1n2g0/",
+          "status": "Pedido indexado",
+          "edition": "1983 com encarte, mídia VG",
+          "price": "R$ 85",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 49,
+    "artist": "Marillion",
+    "title": "Misplaced Childhood",
+    "date": "15 dez · 15h",
+    "condition": "1985 na ficha. Capa dupla e disco VG+.",
+    "currentBid": 30,
+    "nextBid": 35,
+    "ceiling": 40,
+    "priority": "Prog · sem disputa",
+    "tone": "medium",
+    "note": "Eu priorizaria o 211. Aqui, só se ficar perto do próximo.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33640763",
+    "analysis": {
+      "score": 6,
+      "confidence": "média",
+      "greatBuy": 30,
+      "fairBid": 35,
+      "market": "Mesmo título nacional VG+/VG+ arrematado a R$ 20 em 2023. Preço antigo, mas ajuda a não usar os R$ 120–140 pedidos como preço de saída. Adornos já marcou R$ 109.",
+      "risks": "Confirmar EMI-Odeon e interior da capa. O arremate antigo é pontual.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-vinil-marillion-misplaced-childhood-85-nac-gat/up/MLBU5732931585",
+          "status": "Ativo",
+          "edition": "1985, nacional gatefold, grau a confirmar",
+          "price": "R$ 140",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Pinotti Leilões",
+          "url": "https://www.pinottileiloes.com.br/peca/139380-marilion-misplaced-childhood-1985-nacional-gatefold-capa-vg-muito-boa-disco-vg-muito-bom",
+          "status": "Vendido em 10/10/2023",
+          "edition": "Lote 20, 1985 nacional gatefold VG+/VG+",
+          "price": "R$ 20",
+          "shipping": "Martelo, sem comissão e envio",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Beco do Disco",
+          "url": "https://www.becododisco.com.br/vinil-lp/vinil-marillion-misplaced-childhood",
+          "status": "Loja indica disponibilidade imediata",
+          "edition": "EMI-Odeon 1985, gatefold VG+/VG+",
+          "price": "R$ 120",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 61,
+    "artist": "Maria Bethânia",
+    "title": "Álibi",
+    "date": "15 dez · 15h",
+    "condition": "1978. Disco, capa e encarte VG+.",
+    "currentBid": 30,
+    "nextBid": 35,
+    "ceiling": 35,
+    "priority": "Márcio · só no mínimo",
+    "tone": "careful",
+    "note": "Só pegaria para o Márcio com a caixa já montada. Não cobrir outro lance.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33645059",
+    "analysis": {
+      "score": 5,
+      "confidence": "média",
+      "greatBuy": 25,
+      "fairBid": 30,
+      "market": "O exemplar de R$ 45 com encarte já foi testado pelo vendedor. O próximo com comissão deixa só R$ 8,25 de diferença antes dos fretes.",
+      "risks": "O estado da capa do anúncio barato precisa ser conferido. Frete incremental pode consumir a diferença.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-maria-bethania-alibi-c-encarte/up/MLBU6227701778",
+          "status": "Ativo",
+          "edition": "Com encarte; testado, marcas superficiais",
+          "price": "R$ 45",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Achados e Rodados",
+          "url": "https://achadoserodados.com.br/product/lp-maria-bethania-alibi/",
+          "status": "Pedido indexado",
+          "edition": "Philips 1978 VG/VG com encarte",
+          "price": "R$ 68",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 74,
+    "artist": "Cazuza",
+    "title": "Ideologia",
+    "date": "15 dez · 15h",
+    "condition": "Philips 834 722-1, 1988. Capa, disco e encarte VG+.",
+    "currentBid": 40,
+    "nextBid": 45,
+    "ceiling": 60,
+    "priority": "Márcio · rock nacional",
+    "tone": "high",
+    "note": "Dos pedidos do Márcio, é o que eu tentaria primeiro. O selo e o encarte aparecem na foto.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33646719",
+    "analysis": {
+      "score": 7,
+      "confidence": "média",
+      "greatBuy": 45,
+      "fairBid": 50,
+      "market": "Rio Records exibe o VG+/VG+ esgotado a R$ 95. Adornos marcou R$ 109. A Estilhaços pede R$ 150 por uma cópia com chiado pontual.",
+      "risks": "O LP completo é diferente do single homônimo. A prensagem inicial não está comprovada pela foto.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-cazuza-ideologia-original-completo-com-encarte-otimo/up/MLBU6165675603",
+          "status": "Na listagem; pedido alto",
+          "edition": "LP anunciado como completo, com encarte",
+          "price": "R$ 230",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Rio Records",
+          "url": "https://www.riorecords.com.br/produtos/lp-cazuza-ideologia-1988/",
+          "status": "Esgotado",
+          "edition": "Philips Brasil 1988, VG+/VG+",
+          "price": "R$ 95",
+          "shipping": "Frete e total não informados",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Estilhaços Discos",
+          "url": "https://estilhacosdiscos.com.br/produto/cazuza-ideologia-1988/",
+          "status": "Página indica estoque",
+          "edition": "Philips 1988, capa VG, mídia VG+, com encarte e ruído na B2",
+          "price": "R$ 150",
+          "shipping": "A cotar por CEP; total desconhecido",
           "checkedAt": "15/12/2026"
         }
       ]
@@ -89,15 +521,15 @@
     "title": "Profana",
     "date": "15 dez · 15h",
     "condition": "1984; capa VG+, disco e encarte VG++ segundo o leiloeiro.",
-    "currentBid": 20,
-    "nextBid": 25,
+    "currentBid": 25,
+    "nextBid": 30,
     "ceiling": 50,
     "priority": "Prioridade · com encarte",
     "tone": "high",
-    "note": "R$ 26,25 com comissão. É um dos melhores valores de entrada.",
+    "note": "Uma das melhores entradas para fechar a caixa com MPB.",
     "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33652192",
     "analysis": {
-      "score": 8,
+      "score": 7.5,
       "confidence": "média",
       "greatBuy": 25,
       "fairBid": 40,
@@ -120,6 +552,203 @@
           "edition": "RCA, 1984; ótimo estado descrito",
           "price": "R$ 120",
           "shipping": "Retirada na loja; envio não confirmado",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 94,
+    "artist": "Lobão e os Ronaldos",
+    "title": "Ronaldo Foi Pra Guerra",
+    "date": "15 dez · 15h",
+    "condition": "1984 na ficha. Capa e disco VG+, sem menção ao encarte.",
+    "currentBid": 25,
+    "nextBid": 30,
+    "ceiling": 40,
+    "priority": "Rock nacional · até R$ 40",
+    "tone": "medium",
+    "note": "Tentaria no próximo. Não usaria preço de exemplar completo sem ver o encarte.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33652221",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "baixa",
+      "greatBuy": 30,
+      "fairBid": 35,
+      "market": "A loja anuncia a R$ 100 e o Mercado Livre indexa a R$ 160, ambos com encarte. Sem arremate confirmado.",
+      "risks": "Encarte e prensagem indefinidos. Os pedidos podem superestimar a saída.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-lobao-e-os-ronaldos--ronaldo-foi-guerra1984cenc-usado/up/MLBU4314272166",
+          "status": "Pedido indexado",
+          "edition": "1984 com encarte, VG/VG+",
+          "price": "R$ 160",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Loja do Colecionador",
+          "url": "https://lojadocolecionador.com/produtos/lp-lobao-e-os-ronaldos-ronaldo-foi-pra-guerra-1984/",
+          "status": "Loja indica última unidade",
+          "edition": "1984 com encarte, capa boa",
+          "price": "R$ 100",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 103,
+    "artist": "Jean-Michel Jarre",
+    "title": "The Concerts in China (2LP)",
+    "date": "15 dez · 15h",
+    "condition": "1982, Polydor. Dois discos, capa e encarte VG+.",
+    "currentBid": 20,
+    "nextBid": 20,
+    "bidLabel": "Abertura",
+    "ceiling": 20,
+    "priority": "Duplo · só abertura",
+    "tone": "medium",
+    "note": "Sem lance na consulta. Bom para somar à caixa se o peso extra não subir o frete.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33653481",
+    "analysis": {
+      "score": 6,
+      "confidence": "média",
+      "greatBuy": 15,
+      "fairBid": 20,
+      "market": "Há um duplo com encarte a R$ 30 no Mercado Livre. Os pedidos de loja chegam a R$ 60–67, mas não justificam disputa.",
+      "risks": "Checar os quatro lados e o peso do pacote. A diferença para o anúncio barato é só R$ 9 antes dos fretes.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-jean-michel-jarre-the-concerts-in-china-duplo-com-enc/up/MLBU1441096455",
+          "status": "Ativo",
+          "edition": "Duplo com encarte, usado em bom estado",
+          "price": "R$ 30",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Garimpo do Igor",
+          "url": "https://garimpodoigor.com.br/produto/jean-michel-jarre-the-concerts-in-china-duplo/",
+          "status": "Loja indica estoque",
+          "edition": "Duplo com encarte, VG+/VG",
+          "price": "R$ 67",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Nyarlathotep",
+          "url": "https://www.nyarlathotep-records.com.br/produtos/jean-michel-jarre-the-concerts-in-china-lp-duplo-encarte-duplo-1982/",
+          "status": "Pedido indexado",
+          "edition": "Duplo em bom estado, com encarte",
+          "price": "R$ 59,99",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 105,
+    "artist": "Titãs",
+    "title": "Cabeça Dinossauro",
+    "date": "15 dez · 15h",
+    "condition": "1986 na ficha. Capa dupla e disco VG+, encarte não mencionado.",
+    "currentBid": 50,
+    "nextBid": 60,
+    "ceiling": 60,
+    "priority": "Márcio · uma tentativa",
+    "tone": "medium",
+    "note": "O incremento aqui é de R$ 10. Tentaria R$ 60 e deixaria passar se pedirem R$ 70.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33653941",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "média",
+      "greatBuy": 50,
+      "fairBid": 60,
+      "market": "Arremates de agosto: R$ 101 no mesmo grau e R$ 50 com capa pior. A Adornos já marcou R$ 87.",
+      "risks": "Confirmar encarte e estado do miolo. Os martelos não incluem taxas nem entrega.",
+      "comparables": [
+        {
+          "source": "Bokomoko",
+          "url": "https://www.bokomoko.com.br/index.php/peca/346477-album-titas-cabeca-dinossauro-1986-disco-vg-capa-vg",
+          "status": "Vendido em agosto de 2026",
+          "edition": "Lote 86, 1986, VG+/VG+",
+          "price": "R$ 101",
+          "shipping": "Martelo, sem comissão e envio",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Pinotti",
+          "url": "https://www.pinottileiloes.com.br/peca/347353-titas-cabeca-dinossauro-1986-nacional-gatefold-capa-g-com-manchas-alguns-desgastes-e-enrugado-disco-vg-muito-bom",
+          "status": "Vendido em agosto de 2026",
+          "edition": "1986 nacional, capa G+ e disco VG",
+          "price": "R$ 50",
+          "shipping": "Martelo, sem comissão e envio",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Pinotti",
+          "url": "https://pinottileiloes.com.br/catalogo/2515-13o-leilao-100-vinil-pinotti-leiloes?page=3",
+          "status": "Vendido em junho de 2024",
+          "edition": "Lote 47, VG-/VG",
+          "price": "R$ 80",
+          "shipping": "Martelo, sem comissão e envio",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 107,
+    "artist": "Ivan Lins",
+    "title": "Nos Dias de Hoje",
+    "date": "15 dez · 15h",
+    "condition": "1978 na ficha. Capa dupla, disco e encarte VG+.",
+    "currentBid": 20,
+    "nextBid": 20,
+    "bidLabel": "Abertura",
+    "ceiling": 20,
+    "priority": "MPB · só abertura",
+    "tone": "careful",
+    "note": "Apenas para ouvir com o frete já diluído. Não entraria em disputa.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33653954",
+    "analysis": {
+      "score": 5,
+      "confidence": "média",
+      "greatBuy": 15,
+      "fairBid": 20,
+      "market": "Uma edição dos anos 80 aparece a R$ 25. O de R$ 45 de 1978 está esgotado. Mercado Livre indexa pedidos de R$ 50–70.",
+      "risks": "A cópia mais barata é de outra tiragem. Conferir ano no selo e integridade do encarte.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://lista.mercadolivre.com.br/lp-vinil-ivan-lins-nos-dias-de-hoje",
+          "status": "Pedidos indexados",
+          "edition": "Usados, variantes a confirmar",
+          "price": "R$ 50–70",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Midiatorium",
+          "url": "https://www.midiatorium.com.br/pd-c6873-ivan-lins-nos-dias-de-hoje-lp.html",
+          "status": "Pedido indexado",
+          "edition": "Capa dupla, prensagem dos anos 80",
+          "price": "R$ 25",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Molotov Discos",
+          "url": "https://www.molotovdiscos.com.br/produtos/lp-ivan-lins-nos-dias-de-hoje-1978/",
+          "status": "Esgotado",
+          "edition": "1978, VG+/VG",
+          "price": "R$ 45",
+          "shipping": "Frete e total não informados",
           "checkedAt": "15/12/2026"
         }
       ]
@@ -173,15 +802,15 @@
     "title": "Geraes",
     "date": "15 dez · 15h",
     "condition": "1976 declarado; capa dupla, disco e encarte VG+.",
-    "currentBid": 30,
-    "nextBid": 35,
+    "currentBid": 40,
+    "nextBid": 45,
     "ceiling": 50,
     "priority": "Márcio · com encarte",
     "tone": "medium",
-    "note": "R$ 36,75 com comissão. Interessante sobretudo se já for montar uma caixa no Firmino.",
+    "note": "Já chegou ao valor justo. Boa opção se for atender ao Márcio.",
     "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33689035",
     "analysis": {
-      "score": 6.5,
+      "score": 6,
       "confidence": "média",
       "greatBuy": 35,
       "fairBid": 45,
@@ -195,6 +824,57 @@
           "edition": "1976, mídia VG+ e capa VG",
           "price": "R$ 95",
           "shipping": "Frete a cotar; total entregue não verificado",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 165,
+    "artist": "Raul Seixas",
+    "title": "Mata Virgem",
+    "date": "15 dez · 15h",
+    "condition": "1978 na ficha. Warner Bros. BR 36.090 A no selo. Disco e capa VG+.",
+    "currentBid": 30,
+    "nextBid": 35,
+    "ceiling": 70,
+    "priority": "Primeira escolha",
+    "tone": "high",
+    "note": "O melhor dos novos. Na foto, há uma marca no alto da contracapa. Confira se é escrita ou carimbo.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33689055",
+    "analysis": {
+      "score": 8,
+      "confidence": "média",
+      "greatBuy": 45,
+      "fairBid": 60,
+      "market": "A Sonzera oferece um VG+/VG+ por R$ 185 e o Mercado Livre pede R$ 200 por um de 1978. Não confirmei venda equivalente. As ofertas de R$ 40 e R$ 119,98 eram CDs.",
+      "risks": "Selo compatível com 1978, sem confirmação de primeira prensagem ou teste de áudio. A reedição de 1988 tem outro código.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-raul-seixas-mata-virgem/up/MLBU3399611580",
+          "status": "Ativo",
+          "edition": "LP anunciado como 1978, sem grau confirmado",
+          "price": "R$ 200",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Sonzera Records",
+          "url": "https://www.sonzerarecords.com.br/produtos/lp-raul-seixas-mata-virgem-1lpyw/",
+          "status": "Página oferece compra",
+          "edition": "Disco e capa VG+, prensagem a confirmar",
+          "price": "R$ 185 (R$ 170,20 no Pix)",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Virola / Discogs",
+          "url": "https://virola.com.br/master/5227",
+          "status": "Pedidos indexados em 26/11",
+          "edition": "Warner Bros. BR 36.090, graus variados",
+          "price": "Desde R$ 200",
+          "shipping": "A cotar por CEP; total desconhecido",
           "checkedAt": "15/12/2026"
         }
       ]
@@ -285,20 +965,275 @@
     }
   },
   {
+    "lot": 175,
+    "artist": "Jimmy Page",
+    "title": "Outrider",
+    "date": "15 dez · 15h",
+    "condition": "1988, Geffen na foto. Capa dupla e disco VG+.",
+    "currentBid": 25,
+    "nextBid": 30,
+    "ceiling": 45,
+    "priority": "Prioridade · rock",
+    "tone": "high",
+    "note": "Boa segunda escolha para dividir o frete. Não pagaria adicional pelo encarte sem confirmar.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33689613",
+    "analysis": {
+      "score": 7.5,
+      "confidence": "média",
+      "greatBuy": 30,
+      "fairBid": 40,
+      "market": "Pedidos de R$ 80–85, inclusive por exemplares com encarte. Não encontrei arremate equivalente.",
+      "risks": "Encarte não prometido. Estado visual não garante reprodução sem ruído.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-jimmy-page-outrider-com-encarte/up/MLBU1719464735",
+          "status": "Ativo",
+          "edition": "Com encarte e marcas leves; vendedor relata boa reprodução",
+          "price": "R$ 85",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Nal Discos",
+          "url": "https://naldiscos.com.br/produto/lp-vinil-jimmy-page-outrider/",
+          "status": "Preço de loja",
+          "edition": "Capa e disco VG+",
+          "price": "R$ 80",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Boa Viagem Discos",
+          "url": "https://boaviagemdiscos.com.br/produto/jimmy-page-outrider/",
+          "status": "Loja indica estoque",
+          "edition": "Disco VG+, capa VG, com encarte",
+          "price": "R$ 80",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 176,
+    "artist": "Dire Straits",
+    "title": "Brothers in Arms",
+    "date": "15 dez · 15h",
+    "condition": "1985, Vertigo na foto. Capa, mídia e encarte VG+.",
+    "currentBid": 60,
+    "nextBid": 70,
+    "ceiling": 70,
+    "priority": "Márcio · por encomenda",
+    "tone": "careful",
+    "note": "Só pelo pedido do Márcio. Preferiria o Alchemy do lote 243 pelo custo menor e pelos dois LPs.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33689646",
+    "analysis": {
+      "score": 5.5,
+      "confidence": "média",
+      "greatBuy": 50,
+      "fairBid": 65,
+      "market": "Boo e Mercado Livre pedem R$ 104,50–120. O de R$ 49,90 está esgotado. O arremate a R$ 40 é de 2021.",
+      "risks": "Preço acima do meu valor justo. Confirmar encarte completo e interesse do cliente.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-dire-straits-brothers-in-arms/up/MLBU6023996720",
+          "status": "Ativo",
+          "edition": "Vertigo sem grau informado",
+          "price": "R$ 120",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Boo Discos",
+          "url": "https://boodiscos.com.br/produtos/dire-straits-brothers-in-arms-1985-com-encarte-15uam/",
+          "status": "Pedido, estoque a confirmar",
+          "edition": "1985 com encarte, VG/VG+",
+          "price": "R$ 104,50 no Pix",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Metal Music",
+          "url": "https://www.metalmusic.com.br/product-page/vinil-lp-dire-straits-brothers-in-arms-c-encarte-1985",
+          "status": "Esgotado",
+          "edition": "1985 com encarte",
+          "price": "R$ 49,90",
+          "shipping": "Frete e total não informados",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Paladino",
+          "url": "https://paladinoleiloes.com.br/peca/50999-lp-raro-disco-de-vinil-dire-straits-brothers-in-arms-em-otimo-estado",
+          "status": "Vendido em 2021",
+          "edition": "Ótimo estado, etiqueta Mappin",
+          "price": "R$ 40",
+          "shipping": "Martelo, sem comissão e envio",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 184,
+    "artist": "Deep Purple",
+    "title": "Live in London",
+    "date": "15 dez · 15h",
+    "condition": "1982 na ficha. Capa VG, disco e encarte VG+.",
+    "currentBid": 25,
+    "nextBid": 30,
+    "ceiling": 35,
+    "priority": "Deep Purple · para ouvir",
+    "tone": "medium",
+    "note": "Entre os dois Deep Purple, é o de menor desembolso. A capa pesa contra para revenda.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33696285",
+    "analysis": {
+      "score": 6,
+      "confidence": "baixa",
+      "greatBuy": 25,
+      "fairBid": 30,
+      "market": "O pedido indexado a R$ 65 é o parâmetro conservador. A Estante Virtual tem um pedido bem acima, sem evidência de venda.",
+      "risks": "Conferir o desgaste da capa e o ano no selo. Não comparar com o triplo de 2002.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://lista.mercadolivre.com.br/lp-deep-purple-live-in-london",
+          "status": "Pedido indexado",
+          "edition": "LP 1982, grau não confirmado",
+          "price": "R$ 65",
+          "shipping": "Grátis na listagem, depende do CEP",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Estante Virtual",
+          "url": "https://www.estantevirtual.com.br/busca?autor=deep-purple",
+          "status": "Pedido indexado",
+          "edition": "EMI 1982 com encartes e capa com pequenas marcas",
+          "price": "R$ 170",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 192,
+    "artist": "The Sweet",
+    "title": "Sweet Fanny Adams",
+    "date": "15 dez · 15h",
+    "condition": "1974 na ficha, listado como Sweet – Fanny Adams. Capa e disco VG+.",
+    "currentBid": 25,
+    "nextBid": 30,
+    "ceiling": 40,
+    "priority": "Rock · até R$ 40",
+    "tone": "medium",
+    "note": "Candidato para somar ao frete. Usaria o histórico da Adornos como referência conservadora.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33696408",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "média",
+      "greatBuy": 30,
+      "fairBid": 35,
+      "market": "Adornos já marcou R$ 65. Os pedidos de R$ 99 a R$ 150 são mais altos e não confirmam venda.",
+      "risks": "País e variante não determinados. O ano da ficha não prova primeira edição.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/sweet-lp-fanny-adams/up/MLBU5383792619",
+          "status": "Ativo",
+          "edition": "LP, grau não confirmado",
+          "price": "R$ 99",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-sweet-fanny-adams/up/MLBU6074236089",
+          "status": "Na listagem",
+          "edition": "LP, edição a confirmar",
+          "price": "R$ 120",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Vinil 11",
+          "url": "https://vinil11store.com.br/produtos/sweet-fanny-adams-the-sweet-1974-lp-vinil/",
+          "status": "Loja indica uma unidade",
+          "edition": "1974, ótimo estado",
+          "price": "R$ 150 (R$ 145,50 no Pix)",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 193,
+    "artist": "The Mission",
+    "title": "Children",
+    "date": "15 dez · 15h",
+    "condition": "1988, Mercury na foto. Disco, capa e encarte VG+.",
+    "currentBid": 25,
+    "nextBid": 30,
+    "ceiling": 40,
+    "priority": "Prioridade · com encarte",
+    "tone": "high",
+    "note": "Com encarte e por menos da metade do pedido de R$ 70 no próximo lance com comissão.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33696417",
+    "analysis": {
+      "score": 7.5,
+      "confidence": "média",
+      "greatBuy": 30,
+      "fairBid": 35,
+      "market": "O Mercado Livre tem pedidos de R$ 70–74. O de R$ 69,90 da Metal Music esgotou. Adornos já marcou R$ 87. Sem venda confirmada.",
+      "risks": "Conferir a integridade do encarte. A ficha não substitui teste de áudio.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-vinil-the-mission-children-1988-com-encarte/up/MLBU3636051274",
+          "status": "Ativo",
+          "edition": "1988 com encarte, anunciado em ótimo estado",
+          "price": "R$ 70",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-nacional-the-mission-children-frete/up/MLBU3021974117",
+          "status": "Na listagem",
+          "edition": "Nacional, grau não confirmado",
+          "price": "R$ 74",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Metal Music",
+          "url": "https://www.metalmusic.com.br/product-page/vinil-lp-the-mission-children-mb-com-encarte-1988",
+          "status": "Esgotado",
+          "edition": "Nacional, encarte com desgaste",
+          "price": "R$ 69,90",
+          "shipping": "Frete e total não informados",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
     "lot": 197,
     "artist": "Chico Buarque",
     "title": "Meus Caros Amigos",
     "date": "15 dez · 15h",
     "condition": "1976; disco, capa e encarte VG+.",
-    "currentBid": 20,
-    "nextBid": 25,
+    "currentBid": 25,
+    "nextBid": 30,
     "ceiling": 35,
     "priority": "Márcio · frete combinado",
     "tone": "medium",
-    "note": "R$ 26,25 com comissão. Vale somar à caixa; eu não disputaria acima de R$ 35.",
+    "note": "Vale somar à caixa; não disputaria acima de R$ 35.",
     "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33696480",
     "analysis": {
-      "score": 6.5,
+      "score": 6,
       "confidence": "média",
       "greatBuy": 25,
       "fairBid": 30,
@@ -323,15 +1258,15 @@
     "title": "Mestres da MPB Ao Vivo",
     "date": "15 dez · 15h",
     "condition": "1993 declarado; capa e disco VG+. Encarte não informado.",
-    "currentBid": 30,
-    "nextBid": 35,
+    "currentBid": 35,
+    "nextBid": 40,
     "ceiling": 45,
     "priority": "Jorge Ben · para somar ao frete",
-    "tone": "medium",
-    "note": "R$ 36,75 com comissão. Alternativa para quem quer ouvir o Jorge Ben ao vivo.",
+    "tone": "careful",
+    "note": "Só para quem quer o Jorge Ben ao vivo. Não é o Sonsual.",
     "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33696487",
     "analysis": {
-      "score": 6,
+      "score": 5.5,
       "confidence": "baixa",
       "greatBuy": 35,
       "fairBid": 40,
@@ -351,20 +1286,122 @@
     }
   },
   {
+    "lot": 211,
+    "artist": "Marillion",
+    "title": "Script for a Jester’s Tear",
+    "date": "15 dez · 15h",
+    "condition": "1983 na ficha, EMI na foto. Capa dupla e disco VG+.",
+    "currentBid": 30,
+    "nextBid": 35,
+    "ceiling": 45,
+    "priority": "Prog · antes do 49",
+    "tone": "high",
+    "note": "Entre os dois Marillion, tentaria este primeiro. A frente traz a marca da Fluminense FM.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33697459",
+    "analysis": {
+      "score": 7,
+      "confidence": "média",
+      "greatBuy": 35,
+      "fairBid": 40,
+      "market": "Pedidos de R$ 70–79 no Mercado Livre; R$ 110 na Estante Virtual é a referência alta. Sem venda equivalente verificada.",
+      "risks": "A marca da rádio não comprova prensagem promocional. Conferir se há etiqueta ou dano na capa.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-marillion-script-for-a-jesters-tear/up/MLBU3008119860",
+          "status": "Ativo",
+          "edition": "Bom estado e desgaste mínimo nas bordas",
+          "price": "R$ 70",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-vinil-marillion-script-for-a-jesters-tear/up/MLBU4015260379",
+          "status": "Na listagem",
+          "edition": "LP, grau a confirmar",
+          "price": "R$ 79",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Estante Virtual",
+          "url": "https://www.estantevirtual.com.br/busca/script",
+          "status": "Pedido indexado",
+          "edition": "1983, capa dupla, bom estado",
+          "price": "R$ 110",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 214,
+    "artist": "Deep Purple",
+    "title": "Made in Europe",
+    "date": "15 dez · 15h",
+    "condition": "1976 na ficha. Capa dupla e disco VG+.",
+    "currentBid": 35,
+    "nextBid": 40,
+    "ceiling": 45,
+    "priority": "Só com frete dividido",
+    "tone": "medium",
+    "note": "Uma alternativa se perder o lote 184. O anúncio barato deixa pouca margem para disputar.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33697463",
+    "analysis": {
+      "score": 6,
+      "confidence": "média",
+      "greatBuy": 35,
+      "fairBid": 40,
+      "market": "Um pedido de R$ 59,90 apareceu na busca anterior. Na consulta direta, encontrei um a R$ 80. O de R$ 69 era só a capa.",
+      "risks": "Checar a tiragem e se o interior da capa está íntegro. Sem arremate confirmado.",
+      "comparables": [
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/dico-vinil-deep-purple-made-in-europe/up/MLBU5485532058",
+          "status": "Ativo",
+          "edition": "LP, grau a confirmar",
+          "price": "R$ 80",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Mercado Livre",
+          "url": "https://lista.mercadolivre.com.br/lp-deep-purple-made-europe",
+          "status": "Pedido indexado, estoque incerto",
+          "edition": "LP de 1976 anunciado",
+          "price": "R$ 59,90",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Mercado Livre",
+          "url": "https://www.mercadolivre.com.br/lp-deep-purple-made-in-europe-1976/up/MLBU5095446986",
+          "status": "Na listagem",
+          "edition": "1976, edição a conferir",
+          "price": "R$ 89",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
     "lot": 243,
     "artist": "Dire Straits",
     "title": "Alchemy (2LP)",
     "date": "15 dez · 15h",
     "condition": "1984 declarado; capa dupla VG e dois discos VG+.",
-    "currentBid": 25,
-    "nextBid": 30,
+    "currentBid": 40,
+    "nextBid": 45,
     "ceiling": 65,
     "priority": "Prioridade · 2LP",
     "tone": "high",
-    "note": "R$ 31,50 com comissão. Abra as fotos dos dois discos antes de lançar.",
+    "note": "Ainda é minha escolha entre os Dire Straits. Confira os dois discos e o desgaste da capa.",
     "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33727204",
     "analysis": {
-      "score": 8,
+      "score": 7.5,
       "confidence": "média",
       "greatBuy": 40,
       "fairBid": 55,
@@ -396,6 +1433,57 @@
           "edition": "1984, duplo usado",
           "price": "R$ 160",
           "shipping": "Frete a cotar; total entregue não verificado",
+          "checkedAt": "15/12/2026"
+        }
+      ]
+    }
+  },
+  {
+    "lot": 249,
+    "artist": "Van Halen",
+    "title": "Van Halen II",
+    "date": "15 dez · 15h",
+    "condition": "1979 na ficha. Capa e disco VG+. Marca circular na contracapa.",
+    "currentBid": 35,
+    "nextBid": 40,
+    "ceiling": 55,
+    "priority": "Hard rock · fim da sessão",
+    "tone": "medium",
+    "note": "Guardaria para o fim se ainda houver orçamento. Não pagaria prêmio pela data da ficha.",
+    "url": "https://www.claudiofirminoleiloeiro.com.br/peca.asp?id=33727218",
+    "analysis": {
+      "score": 6.5,
+      "confidence": "baixa",
+      "greatBuy": 40,
+      "fairBid": 45,
+      "market": "Encontrei pedidos indexados de R$ 125,40 a R$ 200, sem venda confirmada ou certeza de que sejam a mesma edição.",
+      "risks": "País, edição e encarte não confirmados. A marca de disco reduz o apelo da capa.",
+      "comparables": [
+        {
+          "source": "Shopee",
+          "url": "https://shopee.com.br/list/LP/Sepultura",
+          "status": "Pedido indexado em listagem",
+          "edition": "LP Warner, bom estado",
+          "price": "R$ 125,40 no Pix",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "OLX",
+          "url": "https://www.olx.com.br/anuncios/porta-lp",
+          "status": "Pedido indexado",
+          "edition": "1979 anunciado, sem grau",
+          "price": "R$ 160",
+          "shipping": "A cotar por CEP; total desconhecido",
+          "checkedAt": "15/12/2026"
+        },
+        {
+          "source": "Estante Virtual",
+          "url": "https://www.estantevirtual.com.br/busca?autor=van-halen",
+          "status": "Pedido indexado",
+          "edition": "LP usado, variante não confirmada",
+          "price": "R$ 200",
+          "shipping": "A cotar por CEP; total desconhecido",
           "checkedAt": "15/12/2026"
         }
       ]

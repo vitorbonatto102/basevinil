@@ -3066,7 +3066,7 @@ const auctionEvents: AuctionEvent[] = [
     expiresAt: "2026-12-17T00:00:00-03:00",
     costs: "5% de comissão. Retirada em Petrópolis (RJ); frete a cotar. Horário de fechamento ainda não informado.",
     catalogUrl: "https://www.claudiofirminoleiloeiro.com.br/catalogo.asp?Num=67486&Nav=lista&Sec=Catalogo&Pag=1&Srt=0",
-    updatedAt: "15 dez 2026 · 259 lotes em 9 páginas. Confira no leiloeiro antes de lançar.",
+    updatedAt: "15 dez 2026 · 259 lotes em 9 páginas. Lances conferidos por volta das 14h15. Confirme no leiloeiro.",
     syncCatalog: false,
     items: claudio67486Radar as AuctionWatch[],
   },
