@@ -8,6 +8,7 @@ import bv65902Radar from "./data/bv-65902-radar.json";
 import catavento67354Radar from "./data/catavento-67354-radar.json";
 import bruce66930Radar from "./data/bruce-66930-radar.json";
 import claudio67486Radar from "./data/claudio-67486-radar.json";
+import joaquim67648Radar from "./data/joaquim-67648-radar.json";
 
 type MarketObservation = {
   source: string;
@@ -3058,6 +3059,18 @@ const muller65046AuctionWatch: AuctionWatch[] = [
 ];
 
 const auctionEvents: AuctionEvent[] = [
+  {
+    id: "joaquim-67648",
+    house: "Joaquim Leilões",
+    title: "7º Leilão Joaquim de Música de 2026 · vinil",
+    dates: "21 de dezembro · 20h",
+    expiresAt: "2026-12-23T00:00:00-03:00",
+    costs: "5% de comissão. Curitiba (PR). Pagamento e retirada em até 72h após o término. Envio por conta do comprador; frete a cotar.",
+    catalogUrl: "https://www.joaquimleiloes.com.br/catalogo.asp?Num=67648&p=on&Dia=&Tipo=%7C129%7C&artista=&pesquisa=&Srt=10",
+    updatedAt: "18 dez 2026 · 13h03 · 99 lotes de vinil em 3 páginas. Confirme os lances no leiloeiro. Horário final a confirmar.",
+    syncCatalog: false,
+    items: joaquim67648Radar as AuctionWatch[],
+  },
   {
     id: "claudio-firmino-67486",
     house: "Claudio Firmino Leiloeiro",
